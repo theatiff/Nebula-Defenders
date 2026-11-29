@@ -33,6 +33,9 @@ class Obstacle:
 					block = Block(pos_x, pos_y)
 					self.blocks_group.add(block)
 
+<<<<<<< HEAD
 		# Quick outer bounds: only test individual blocks when a sprite
 		# is close enough to this obstacle.
 		self.rect = pygame.Rect(x, y, len(grid[0]) * 3, len(grid) * 3)
+=======
+>>>>>>> 1f2ef6409a5c89a6025f800c4fd9f5f6eb940921

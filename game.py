@@ -23,9 +23,15 @@ class Game:
 		self.run = True
 		self.score = 0
 		self.highscore = 0
+<<<<<<< HEAD
 		self.explosion_sound = pygame.mixer.Sound("Sounds/explosion.ogg")
 		self.load_highscore()
 		pygame.mixer.music.load("Sounds/music.ogg")
+=======
+		self.explosion_sound = pygame.mixer.Sound("Sounds/explosion.wav")
+		self.load_highscore()
+		pygame.mixer.music.load("Sounds/music.wav")
+>>>>>>> 1f2ef6409a5c89a6025f800c4fd9f5f6eb940921
 		pygame.mixer.music.set_volume(0.5)
 		pygame.mixer.music.play(-1)
 
@@ -101,10 +107,15 @@ class Game:
 					laser_sprite.kill()
 
 				for obstacle in self.obstacles:
+<<<<<<< HEAD
 					if obstacle.rect.colliderect(laser_sprite.rect):
 						if pygame.sprite.spritecollide(laser_sprite, obstacle.blocks_group, True):
 							laser_sprite.kill()
 							break
+=======
+					if pygame.sprite.spritecollide(laser_sprite, obstacle.blocks_group, True):
+						laser_sprite.kill()
+>>>>>>> 1f2ef6409a5c89a6025f800c4fd9f5f6eb940921
 
 		#Alien Lasers
 		if self.alien_lasers_group:
@@ -116,16 +127,25 @@ class Game:
 						self.game_over()
 
 				for obstacle in self.obstacles:
+<<<<<<< HEAD
 					if obstacle.rect.colliderect(laser_sprite.rect):
 						if pygame.sprite.spritecollide(laser_sprite, obstacle.blocks_group, True):
 							laser_sprite.kill()
 							break
+=======
+					if pygame.sprite.spritecollide(laser_sprite, obstacle.blocks_group, True):
+						laser_sprite.kill()
+>>>>>>> 1f2ef6409a5c89a6025f800c4fd9f5f6eb940921
 
 		if self.aliens_group:
 			for alien in self.aliens_group:
 				for obstacle in self.obstacles:
+<<<<<<< HEAD
 					if obstacle.rect.colliderect(alien.rect):
 						pygame.sprite.spritecollide(alien, obstacle.blocks_group, True)
+=======
+					pygame.sprite.spritecollide(alien, obstacle.blocks_group, True)
+>>>>>>> 1f2ef6409a5c89a6025f800c4fd9f5f6eb940921
 
 				if pygame.sprite.spritecollide(alien, self.spaceship_group, False):
 					self.game_over()
@@ -148,12 +168,17 @@ class Game:
 		if self.score > self.highscore:
 			self.highscore = self.score
 
+<<<<<<< HEAD
 			try:
 				with open("highscore.txt", "w") as file:
 					file.write(str(self.highscore))
 			except OSError:
 				# Some browser builds may use a read-only filesystem.
 				pass
+=======
+			with open("highscore.txt", "w") as file:
+				file.write(str(self.highscore))
+>>>>>>> 1f2ef6409a5c89a6025f800c4fd9f5f6eb940921
 
 	def load_highscore(self):
 		try:

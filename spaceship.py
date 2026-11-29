@@ -14,7 +14,11 @@ class Spaceship(pygame.sprite.Sprite):
 		self.laser_ready = True
 		self.laser_time = 0
 		self.laser_delay = 300
+<<<<<<< HEAD
 		self.laser_sound = pygame.mixer.Sound("Sounds/laser.ogg")
+=======
+		self.laser_sound = pygame.mixer.Sound("Sounds/laser.wav")
+>>>>>>> 1f2ef6409a5c89a6025f800c4fd9f5f6eb940921
 
 	def get_user_input(self):
 		keys = pygame.key.get_pressed()
