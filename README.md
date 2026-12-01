@@ -117,7 +117,7 @@ Specialization in Artificial Intelligence and Machine Learning
 ## Find Me Online
 For questions, suggestions, or feedback, feel free to connect with me.
 
-* **Portfolio:** [Webspace](https://theatif.netlify.app/)
+* **Portfolio:** [Webspace](https://theatif.pages.dev)
 * **GitHub:** [Atif Khan](https://github.com/theatiff/)
 
 ## Disclaimer
@@ -126,7 +126,6 @@ This project is provided for educational and entertainment purposes only. Use it
 
 ---
 
-<<<<<<< HEAD
 ## Play in a web browser (free)
 
 This project can be built for the web with [Pygbag](https://pygame-web.github.io/).
@@ -138,4 +137,3 @@ This project can be built for the web with [Pygbag](https://pygame-web.github.io
 
 The web build is generated in `build/web`. Upload the contents of that folder to a GitHub Pages deployment branch to publish the browser version.
 =======
->>>>>>> 1f2ef6409a5c89a6025f800c4fd9f5f6eb940921
