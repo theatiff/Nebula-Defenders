@@ -103,6 +103,15 @@ python main.py
 - Destroying the mystery ship awards **500 points**.
 - Your best score is saved in `highscore.txt`.
 
+## Play in a web browser (free)
+
+This project can be built for the web with [Pygbag](https://pygame-web.github.io/).
+
+1. Install Pygbag: `python -m pip install pygbag`
+2. Open a terminal in this project folder.
+3. Run: `python -m pygbag .`
+4. Open `http://localhost:8000` in your browser.
+
 ## License
 
 This project is licensed under the MIT license. You are free to use, modify, and distribute this project according to the license terms.
@@ -126,14 +135,3 @@ This project is provided for educational and entertainment purposes only. Use it
 
 ---
 
-## Play in a web browser (free)
-
-This project can be built for the web with [Pygbag](https://pygame-web.github.io/).
-
-1. Install Pygbag: `python -m pip install pygbag`
-2. Open a terminal in this project folder.
-3. Run: `python -m pygbag .`
-4. Open `http://localhost:8000` in your browser.
-
-The web build is generated in `build/web`. Upload the contents of that folder to a GitHub Pages deployment branch to publish the browser version.
-=======
